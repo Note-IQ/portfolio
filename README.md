@@ -19,6 +19,14 @@ Relatório em **Power BI** para explorar o desempenho comercial, acompanhar indi
 
 **[Baixar o arquivo Power BI (.pbix)](Projeto_Vendas.pbix?raw=true)**
 
+### Vendas gerais
+
+![Página Vendas gerais: receita, lucro, margem, lojas no topo, mapa por região e evolução mensal](imagens/vendas-gerais.jpg)
+
+### Vendedores
+
+![Página Vendedores: indicadores da equipe, carrossel de vendedores, vendedor em foco e ranking](imagens/vendedores.jpg)
+
 ### Perguntas que orientam a análise
 
 - Como a receita evolui ao longo do tempo?
